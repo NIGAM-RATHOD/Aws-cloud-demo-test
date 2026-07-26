@@ -2,4 +2,4 @@
 2:I[39756,["/Aws-cloud-demo-test/_next/static/chunks/3vjk3zkkqn-2c.js","/Aws-cloud-demo-test/_next/static/chunks/256whwvw_y7jv.js"],"default"]
 3:I[37457,["/Aws-cloud-demo-test/_next/static/chunks/3vjk3zkkqn-2c.js","/Aws-cloud-demo-test/_next/static/chunks/256whwvw_y7jv.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"s_iep9W77SLXSm09lxhRG"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"g38uW0iAWz4vsKKjmwzbG"}
